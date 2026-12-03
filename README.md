@@ -45,4 +45,4 @@ File nguồn:
 ![Sơ đồ trạng thái](so_do_drawio/H05_so_do_trang_thai.png)
 
 File nguồn: 
-[Sơ đồ trạng thái](so_do_drawio/H05_so_do_trang_thai..xml)
+[Sơ đồ trạng thái](so_do_drawio/H05_so_do_trang_thai.xml)
