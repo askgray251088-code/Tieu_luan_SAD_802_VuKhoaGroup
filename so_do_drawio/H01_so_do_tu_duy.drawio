@@ -1,0 +1,157 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram id="H01_so_do_tu_duy" name="H01_so_do_tu_duy">
+    <mxGraphModel dx="1631" dy="856" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-55" parent="1" style="rounded=0;arcSize=12;fontSize=13;fontSize=18;fontStyle=1;strokeWidth=2;html=1;whiteSpace=wrap;curved=0;" value="Hệ thống&lt;br&gt;đặt bàn" vertex="1">
+          <mxGeometry height="110" width="220" x="1482.6263736263736" y="531.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-56" parent="1" style="rounded=0;arcSize=12;fontSize=13;fontStyle=1;html=1;whiteSpace=wrap;curved=0;" value="Tác nhân&lt;br&gt;người sử dụng" vertex="1">
+          <mxGeometry height="75" width="180" x="1222.6263736263736" y="301.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-57" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-55" style="endArrow=none;strokeWidth=2;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-58" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Khách hàng" vertex="1">
+          <mxGeometry height="40" width="250" x="892.6263736263736" y="276.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-59" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-56" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-58" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-60" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Nhân viên · Quản lý" vertex="1">
+          <mxGeometry height="40" width="250" x="892.6263736263736" y="331.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-61" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-56" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-60" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-62" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Bộ hẹn giờ (tự động)" vertex="1">
+          <mxGeometry height="40" width="250" x="892.6263736263736" y="386.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-63" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-56" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-62" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-64" parent="1" style="rounded=0;arcSize=12;fontSize=13;fontStyle=1;html=1;whiteSpace=wrap;curved=0;" value="Đối tượng&lt;br&gt;dữ liệu chính" vertex="1">
+          <mxGeometry height="75" width="180" x="1222.6263736263736" y="536.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-65" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-55" style="endArrow=none;strokeWidth=2;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-64" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-66" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Khách hàng · Nhân viên" vertex="1">
+          <mxGeometry height="40" width="250" x="892.6263736263736" y="511.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-67" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-64" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-66" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-68" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Bàn · Khu vực" vertex="1">
+          <mxGeometry height="40" width="250" x="892.6263736263736" y="566.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-69" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-64" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-68" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-70" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Lượt đặt · Nhật ký" vertex="1">
+          <mxGeometry height="40" width="250" x="892.6263736263736" y="621.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-71" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-64" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-70" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-72" parent="1" style="rounded=0;arcSize=12;fontSize=13;fontStyle=1;html=1;whiteSpace=wrap;curved=0;" value="Trạng thái&lt;br&gt;của lượt đặt" vertex="1">
+          <mxGeometry height="75" width="180" x="1222.6263736263736" y="771.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-73" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-55" style="endArrow=none;strokeWidth=2;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-72" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-74" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Đã xác nhận" vertex="1">
+          <mxGeometry height="40" width="250" x="892.6263736263736" y="746.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-75" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-72" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-74" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-76" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Đã check-in → Hoàn thành" vertex="1">
+          <mxGeometry height="40" width="250" x="892.6263736263736" y="801.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-77" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-72" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-76" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-78" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Đã hủy / Vắng mặt" vertex="1">
+          <mxGeometry height="40" width="250" x="892.6263736263736" y="856.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-79" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-72" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-78" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-80" parent="1" style="rounded=0;arcSize=12;fontSize=13;fontStyle=1;html=1;whiteSpace=wrap;curved=0;" value="Chức năng&lt;br&gt;dành cho khách" vertex="1">
+          <mxGeometry height="75" width="180" x="1782.6263736263736" y="301.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-81" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-55" style="endArrow=none;strokeWidth=2;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-80" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-82" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Tra cứu bàn trống" vertex="1">
+          <mxGeometry height="40" width="250" x="2042.6263736263736" y="276.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-83" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-80" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-82" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-84" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Đặt · đổi · hủy bàn" vertex="1">
+          <mxGeometry height="40" width="250" x="2042.6263736263736" y="331.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-85" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-80" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-84" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-86" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Tra cứu lượt đặt" vertex="1">
+          <mxGeometry height="40" width="250" x="2042.6263736263736" y="386.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-87" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-80" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-86" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-88" parent="1" style="rounded=0;arcSize=12;fontSize=13;fontStyle=1;html=1;whiteSpace=wrap;curved=0;" value="Chức năng&lt;br&gt;nội bộ" vertex="1">
+          <mxGeometry height="75" width="180" x="1782.6263736263736" y="536.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-89" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-55" style="endArrow=none;strokeWidth=2;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-88" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-90" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Sơ đồ bàn · danh sách khách" vertex="1">
+          <mxGeometry height="40" width="250" x="2042.6263736263736" y="511.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-91" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-88" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-90" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-92" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Check-in QR · trả bàn" vertex="1">
+          <mxGeometry height="40" width="250" x="2042.6263736263736" y="566.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-93" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-88" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-92" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-94" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Bàn · nhân sự · nhật ký" vertex="1">
+          <mxGeometry height="40" width="250" x="2042.6263736263736" y="621.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-95" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-88" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-94" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-96" parent="1" style="rounded=0;arcSize=12;fontSize=13;fontStyle=1;html=1;whiteSpace=wrap;curved=0;" value="Quy tắc&lt;br&gt;nghiệp vụ" vertex="1">
+          <mxGeometry height="75" width="180" x="1782.6263736263736" y="771.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-97" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-55" style="endArrow=none;strokeWidth=2;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-96" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-98" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Mở cửa 10:00 – 22:00" vertex="1">
+          <mxGeometry height="40" width="250" x="2042.6263736263736" y="746.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-99" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-96" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-98" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-100" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Lượt 90&amp;#x27;, dọn bàn 15&amp;#x27;" vertex="1">
+          <mxGeometry height="40" width="250" x="2042.6263736263736" y="801.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-101" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-96" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-100" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-102" parent="1" style="rounded=0;arcSize=12;fontSize=13;arcSize=20;fontSize=12;html=1;whiteSpace=wrap;curved=0;" value="Đổi / hủy trước 2 giờ" vertex="1">
+          <mxGeometry height="40" width="250" x="2042.6263736263736" y="856.032967032967" as="geometry" />
+        </mxCell>
+        <mxCell id="cgm3HoIFtaHpbNYcTlI9-103" edge="1" parent="1" source="cgm3HoIFtaHpbNYcTlI9-96" style="endArrow=none;html=1;rounded=0;curved=0;" target="cgm3HoIFtaHpbNYcTlI9-102" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
