@@ -1,4 +1,4 @@
-# Hệ thống đặt bàn Nhà hàng Hương Việt (Python + Flask + MySQL 8)
+# Hệ thống đặt bàn Nhà hàng Vũ Khoa (Python + Flask + MySQL 8)
 
 > Ký hiệu **`***`** trong code = chỗ bạn **cần kiểm tra / thay đổi** khi chạy trên máy khác.
 > Tìm nhanh toàn bộ: `grep -rn "\*\*\*" app database tests run.py demo.py` (Windows: Ctrl+Shift+F, gõ `***`).
@@ -71,5 +71,5 @@ app/       config.py  db.py  services.py  app.py      # cấu hình · kết n�
            templates/  static/
 tests/     test_booking.py  test_admin.py  test_web.py
 run.py  demo.py                                        # khởi chạy web · chạy thử nghiệp vụ
-docs/      Dac_ta_He_thong_Dat_ban_Huong_Viet.docx    # tài liệu đặc tả (khuôn mẫu FaceShop)
+docs/      Dac_ta_He_thong_Dat_ban_Vu_Khoa.docx    # tài liệu đặc tả (khuôn mẫu FaceShop)
 ```
