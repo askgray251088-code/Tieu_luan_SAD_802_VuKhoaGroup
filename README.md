@@ -18,3 +18,17 @@
 
 File nguồn: 
 [Sơ đồ tư duy](so_do_drawio/H01_so_do_tu_duy.xml)
+
+## 2. Use case diagram
+
+![Use case](so_do_drawio/H02_use_case_drawio.png)
+
+File nguồn: 
+[Use case](so_do_drawio/H02_use_case_drawio.xml)
+
+## 3. Use case cấp 2
+
+![Use case](so_do_drawio/H03_use_case_cap2.png)
+
+File nguồn: 
+[Use case cấp 2](so_do_drawio/H03_use_case_cap2.xml)
