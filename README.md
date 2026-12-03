@@ -12,4 +12,4 @@
 
 ## Use Case Diagram
 
-[H01_so_do_tu_duy.drawio](so_do_drawio/H01_so_do_tu_duy.drawio)
+[H01_so_do_tu_duy.xml](so_do_drawio/H01_so_do_tu_duy.xml)
