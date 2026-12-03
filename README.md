@@ -15,4 +15,4 @@
 ![Use Case Diagram](so_do_drawio/H01_so_do_tu_duy.png)
 
 File nguồn: 
-[UseCase.drawio](so_do_drawio/H01_so_do_tu_duy.drawio)
+[H01_so_do_tu_duy.drawio](so_do_drawio/H01_so_do_tu_duy.drawio)
