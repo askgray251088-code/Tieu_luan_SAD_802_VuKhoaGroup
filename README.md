@@ -1,5 +1,7 @@
 # Hệ thống đặt bàn nhà hàng
 - Đề tài nhóm Vũ Khoa
+- Subject: Phân tích và Thiết kế Hệ thống (Systems Analysis and Design – SAD)
+- Instructor: Vũ Đình Long
 ## Danh sách thành viên
 - Hệ thống được thực hiện bởi 4 thành viên:
 
