@@ -32,3 +32,17 @@ File nguồn:
 
 File nguồn: 
 [Use case cấp 2](so_do_drawio/H03_use_case_cap2_dat_ban.xml)
+
+## 4. Class diagram
+
+![Class diagram](so_do_drawio/H04_so_do_lop.png)
+
+File nguồn: 
+[Class diagram](so_do_drawio/H04_so_do_lop.xml)
+
+## 5. Sơ đồ trạng thái
+
+![Sơ đồ trạng thái](so_do_drawio/H05_so_do_trang_thai.png)
+
+File nguồn: 
+[Sơ đồ trạng thái](so_do_drawio/H05_so_do_trang_thai..xml)
