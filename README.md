@@ -10,3 +10,9 @@
 | **3** | Phan Hoàng Tấn Dũng  | Backend Developer | Python, MySQL, Flask | 100% |
 | **4** | Trịnh Nguyễn Kỳ Anh | Frontend + QA | HTML/CSS/JS, pytest | 80 % |
 
+## Use Case Diagram
+
+![Use Case Diagram](so_do_drawio/H01_so_do_tu_duy.png)
+
+File nguồn: 
+[UseCase.drawio](so_do_drawio/H01_so_do_tu_duy.drawio)
