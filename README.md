@@ -24,11 +24,11 @@ File nguồn:
 ![Use case](so_do_drawio/H02_use_case_drawio.png)
 
 File nguồn: 
-[Use case](so_do_drawio/H02_use_case_drawio.xml)
+[Use case](so_do_drawio/H02_use_case_tong_quan.xml)
 
 ## 3. Use case cấp 2
 
-![Use case](so_do_drawio/H03_use_case_cap2.png)
+![Use case](so_do_drawio/H03_use_case_cap2_dat_ban.png)
 
 File nguồn: 
-[Use case cấp 2](so_do_drawio/H03_use_case_cap2.xml)
+[Use case cấp 2](so_do_drawio/H03_use_case_cap2_dat_ban.xml)
