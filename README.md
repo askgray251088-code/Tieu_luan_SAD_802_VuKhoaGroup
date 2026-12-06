@@ -46,3 +46,46 @@ File nguồn:
 
 File nguồn: 
 [Sơ đồ trạng thái](so_do_drawio/H05_so_do_trang_thai.xml)
+
+## 6. Kiến trúc 3 tầng
+
+![Kiến trúc 3 tầng](so_do_drawio/H06_kien_truc_3_tang.png)
+
+File nguồn: 
+[Kiến trúc 3 tầng](so_do_drawio/H06_kien_truc_3_tang.xml)
+
+## 7. Sequence đặt bàn
+
+![Sequence đặt bàn](so_do_drawio/H07_sequence_daw_ban.png)
+
+File nguồn: 
+[Sequence đặt bàn](so_do_drawio/H07_sequence_dat_ban.xml)
+
+## 8. Activity đặt bàn
+
+![Activity đặt bàn](so_do_drawio/H08_activity_dat_ban.png)
+
+File nguồn: 
+[Activity đặt bàn](so_do_drawio/H08_activity_dat_ban.xml)
+
+## 9. ERD cơ sở dữ liệu
+
+![ERD cơ sở dữ liệu](so_do_drawio/H09_erd_co_so_du_lieu.png)
+
+File nguồn: 
+[ERD cơ sở dữ liệu](so_do_drawio/H09_erd_co_so_du_lieu.xml)
+
+## 10. Giao diện đặt bàn
+
+![Giao diện đặt bàn](so_do_drawio/H10_giao_dien_dat_ban.png)
+
+File nguồn: 
+[Giao diện đặt bàn](so_do_drawio/H10_giao_dien_dat_ban.xml)
+
+## 11. Giao diện sơ đồ bàn
+
+![Giao diện sơ đồ bàn](so_do_drawio/H11_giao_dien_so_do_ban.png)
+
+File nguồn: 
+[Giao diện sơ đồ bàn](so_do_drawio/H11_giao_dien_so_do_ban.xml)
+
