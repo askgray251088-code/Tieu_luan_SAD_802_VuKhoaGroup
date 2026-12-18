@@ -9,8 +9,8 @@ Trường Đại học giao thông vận tải thành phố Hồ Chí Minh
 | STT | Họ và Tên | Vai trò | Nhiệm vụ chính | Đóng góp |
 | :--- | :--- | :--- | :--- | :--- |
 | **1** | Đặng Vũ Khoa| Trưởng nhóm + BA | Phân tích, viết tài liệu, quản lý tiến độ | 100% |
-| **2** | Huỳnh Tuấn Kiệt| Thiết kế hệ thống + CSDL | ERD, MySQL | 100% |
-| **3** | Phan Hoàng Tấn Dũng  | Backend Developer | MySQL ,UML| 100% |
+| **2** | Huỳnh Tuấn Kiệt| Thiết kế hệ thống + CSDL | UML, MySQL | 100% |
+| **3** | Phan Hoàng Tấn Dũng  | Backend Developer | MySQL, Use case, ERD| 100% |
 | **4** | Trịnh Nguyễn Kỳ Anh | Frontend + QA | HTML/CSS/JS, pytest | 80 % |
 
 ## 1. Sơ đồ tư duy
