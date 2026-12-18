@@ -30,13 +30,13 @@ POOL_SIZE = int(os.getenv("DATBAN_POOL", "5"))   # số kết nối MySQL giữ 
 SECRET_KEY = os.getenv("DATBAN_SECRET", "dev-only-change-me")
 # *** THAY: "127.0.0.1" = chỉ máy này truy cập. Đổi thành "0.0.0.0" để điện thoại/máy khác
 # ***       trong cùng mạng Wi-Fi truy cập được (cần để nhân viên quét QR bằng điện thoại).  [DATBAN_WEB_HOST]
-WEB_HOST = os.getenv("DATBAN_WEB_HOST", "127.0.0.1")
+WEB_HOST = os.getenv("DATBAN_WEB_HOST", "0.0.0.0")
 # *** THAY nếu cổng 5000 đang bị chương trình khác dùng. [DATBAN_WEB_PORT]
 WEB_PORT = int(os.getenv("DATBAN_WEB_PORT", "5000"))
 # *** THAY: địa chỉ mà ĐIỆN THOẠI dùng để mở web, ví dụ "http://192.168.1.10:5000" (IP máy chạy server).
 # ***       Địa chỉ này được mã hóa vào mã QR. Để trống = dùng địa chỉ trình duyệt đang mở
 # ***       (sẽ KHÔNG quét được bằng điện thoại nếu đang mở bằng localhost).  [DATBAN_BASE_URL]
-BASE_URL = os.getenv("DATBAN_BASE_URL", "").rstrip("/")
+BASE_URL = os.getenv("DATBAN_BASE_URL", "http://192.168.1.122:5000").rstrip("/")
 # *** THAY: đặt False khi triển khai thật (debug=True làm lộ mã nguồn khi lỗi). [DATBAN_DEBUG=0/1]
 DEBUG = os.getenv("DATBAN_DEBUG", "1") == "1"
 # Giới hạn chống spam: tối đa N lần gửi form đặt bàn / đăng nhập trong 60 giây cho mỗi địa chỉ IP

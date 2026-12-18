@@ -28,7 +28,8 @@ def _mysql(sql, db=None):
 
 @pytest.fixture()
 def conn():
-    _mysql((ROOT / "database/schema.sql").read_text(encoding="utf8").replace("datban", "datban_test"))
+    _mysql("DROP DATABASE IF EXISTS datban_test;\n"
+           + (ROOT / "database/schema.sql").read_text(encoding="utf8").replace("datban", "datban_test"))
     _mysql((ROOT / "database/seed.sql").read_text(encoding="utf8"), db="datban_test")
     c = get_conn(database="datban_test")
     yield c
